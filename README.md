@@ -99,3 +99,8 @@ This MCP server is perfect for:
 - **Performance Tuning** - Analyzing query plans and optimizing database performance
 - **Documentation** - Generating database documentation and schemas
 - **Migration Planning** - Understanding existing database structures
+
+## Documentation & Write-up
+
+- **Project overview & quickstart:** [DBMcp on ar7al.dev](https://ar7al.dev/projects/dbmcp)
+- **Architecture deep dive:** [Go Driver Interface Pattern: Refactoring DBMcp](https://ar7al.dev/blog/go-driver-interface-pattern)
